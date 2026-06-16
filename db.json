@@ -1,0 +1,70 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john.doe@example.com"
+    },
+    {
+      "id": 2,
+      "name": "Mary Jane",
+      "email": "mary.jane@example.com"
+    },
+    {
+      "id": 3,
+      "name": "Jane Smith",
+      "email": "jane.smith@example.com",
+      "cpf": 123456
+    },
+    {
+      "id": 4,
+      "name": "Alice Johnson",
+      "email": "alice.johnson@example.com"
+    },
+    {
+      "name": "Sr Linguiça",
+      "email": "linguicao@example.com",
+      "id": 5
+    },
+    {
+      "name": "ZIKA DO BAGUI OBALA",
+      "email": "emailgangueiro@example.com",
+      "cordoolhos": "azul turqueza",
+      "revolver": "38",
+      "id": 6
+    }
+  ],
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Mouse Gamer",
+      "preco": 450,
+      "PRECO": "400"
+    },
+    {
+      "id": 2,
+      "nome": "Teclado",
+      "preco": 350
+    },
+    {
+      "id": 3,
+      "nome": "Monitor",
+      "preco": 1299.99
+    },
+    {
+      "nome": "Webcam",
+      "preco": 199.99,
+      "id": 5
+    },
+    {
+      "nome": "CPU",
+      "preco": 1000,
+      "id": 18
+    },
+    {
+      "nome": "memoria RAM 32GB",
+      "preco": 1800,
+      "id": 19
+    }
+  ]
+}
